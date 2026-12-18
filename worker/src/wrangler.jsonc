@@ -1,1 +1,12 @@
-
+{
+  "name": "beach-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "beachfinder",
+      "database_id": "5eaf8655-ebc1-463d-aea3-48ea53e96141"
+    }
+  ]
+}
