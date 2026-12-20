@@ -93,14 +93,6 @@ VALUES
     'Tondol, Anda, Pangasinan'
 ),
 (
-    'Quinaoayan Island',
-    'Anda',
-    'To verify',
-    'https://www.google.com/maps/search/?api=1&query=Quinaoayan+Island+Anda+Pangasinan',
-    'Island Beach',
-    'Anda, Pangasinan'
-),
-(
     'Cory Island',
     'Anda',
     'To verify',
